@@ -1,0 +1,6 @@
+{
+  "name": "Videotron Konstruksi",
+  "description": "Layar videotron TV profesional bertema konstruksi dengan slideshow 50 gambar latar, teks berjalan, serta slide otomatis teks, tabel, dan grafik dari tautan Google Sheets setiap 6 detik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
